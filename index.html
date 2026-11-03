@@ -531,7 +531,7 @@
 <script>
   document.querySelectorAll('.qbtn').forEach(btn=>{
     btn.addEventListener('click',()=>{
-      const item=btn.parentElement;
+      const item=btn.closest('.item');
       const isOpen=!item.classList.contains('open');
       document.querySelectorAll('.item.open').forEach(other=>{
         other.classList.remove('open');
